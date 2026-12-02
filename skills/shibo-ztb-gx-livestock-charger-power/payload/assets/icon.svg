@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 折角标书页底座 -->
+  <rect x="48" y="48" width="928" height="928" rx="70" fill="#1f2d3d"/>
+  <polygon points="864,48 976,48 976,160" fill="#2b3e52"/>
+  <line x1="864" y1="48" x2="976" y2="160" stroke="#ffffff" stroke-width="3"/>
+  <!-- 金色地平线 -->
+  <rect x="64" y="876" width="896" height="20" rx="10" fill="#d4a017"/>
+  <!-- ① 电源适配器盒 -->
+  <rect x="372" y="300" width="280" height="160" rx="24" fill="#f4f6f8"/>
+  <!-- AC 插脚（金色两支） -->
+  <rect x="440" y="268" width="28" height="34" rx="6" fill="#d4a017"/>
+  <rect x="556" y="268" width="28" height="34" rx="6" fill="#d4a017"/>
+  <!-- DC 接口（金色，盒底中央） -->
+  <rect x="492" y="460" width="40" height="32" rx="8" fill="#d4a017"/>
+  <!-- ② 蓄电池盒 -->
+  <rect x="404" y="556" width="216" height="180" rx="20" fill="#f4f6f8"/>
+  <!-- 顶部极柱 -->
+  <rect x="496" y="540" width="32" height="20" rx="6" fill="#f4f6f8"/>
+  <!-- 金色电量条（三段） -->
+  <rect x="432" y="588" width="160" height="26" rx="8" fill="#d4a017"/>
+  <rect x="432" y="630" width="160" height="26" rx="8" fill="#d4a017"/>
+  <rect x="432" y="672" width="160" height="26" rx="8" fill="#d4a017"/>
+  <!-- ③ 金色充电连线 -->
+  <line x1="512" y1="492" x2="512" y2="540" stroke="#d4a017" stroke-width="16"/>
+</svg>
